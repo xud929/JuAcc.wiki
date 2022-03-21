@@ -1,3 +1,5 @@
+The linear beam optics is bench-marked with MADX.
+
 # Transfer Matrix
 The 6-by-6 transfer matrix is returned by
 ```
