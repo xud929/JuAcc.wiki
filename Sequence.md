@@ -1,7 +1,3 @@
-The element definition is consistent with MADX.
+The Sequence struct just wraps an array of Accelerator Elements. A lot of functions are defined to make it easier to use.
 
-# Dipole
-```
-SBend(;L,Angle,K1=0.0,E1=0.0,E2=0.0,FInt1=0.0,FInt2=0.0,Name::String="")
-RBend(;L,Angle,K1=0.0,E1=0.0,E2=0.0,FInt1=0.0,FInt2=0.0,Name::String="")
-```
+```getIndexByName(seq::Sequence,name::String)``` and ```getIndexByClass(seq::Sequence,cls::Type{U}) where {U<:AbstractElement}``` return an array of element index.
