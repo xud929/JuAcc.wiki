@@ -23,6 +23,11 @@ or propagated by
 ```
 tw1=twissPropagate(tw0::EdwardsTengTwiss,M::Matrix{RealType})
 ```
+To get all twiss functions along a sequence, please use
+```
+twissPropagate(tw0::EdwardsTengTwiss,seq::Sequence,beam::AbstractBeam=_beam[])
+```
+
 The linear Jacobian matrix from normal space, in which the transfer matrix is a pure rotation,
 to the phase space (x,px,y,py,z,pz)
 ```
