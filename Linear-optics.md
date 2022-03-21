@@ -23,10 +23,10 @@ or propagated by
 ```
 tw1=twissPropagate(tw0::EdwardsTengTwiss,M::Matrix{RealType})
 ```
-The linear Jacobian matrix from normal space, in which the transfer matrix is a pure rotation
-$
-M=[\cos\phi_x \sin\phi_x]
-$
-
+The linear Jacobian matrix from normal space, in which the transfer matrix is a pure rotation,
 to the phase space (x,px,y,py,z,pz)
+```
+V=normalMatrix(tw::EdwardsTengTwiss)
+```
+The rotation in normal space is then given by $M=VRV^{-1}$
 
